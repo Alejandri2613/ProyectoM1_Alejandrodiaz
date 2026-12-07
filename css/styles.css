@@ -1,0 +1,211 @@
+/* 1. Variables */
+:root{
+    --color-fondo: #f8fafc;
+    --color-superficie: #ffffff;
+    --color-texto:#1e293b;
+    --color-texto-suave:  #475569;
+    --color-primario: #046889;
+    --color-primario-hover: #03506a;
+    --color-borde: #cbd5e1;
+    --color-foco:#b45309;
+    --radio: 12px;
+    --sombra: 0 2px 8px rgba(15, 23, 42, 0.08);
+    --fuente: system-ui, "Segoe UI", Roboto, sans-serif;
+}
+
+    /* 2. Reset básico*/
+    *,
+    *::before,
+    *::after{
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+
+}
+
+/* 3. Base */
+body{
+    font-family: var(--fuente);
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    line-height: 1.5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* 4. Header */
+.header{
+    text-align: center;
+    padding: 2rem 1rem 1rem;
+}
+
+.header h1{
+    font-size: 2rem;
+}
+.header p{
+    color: var(--color-texto-suave);
+}
+
+/* 5. Main */
+main{  
+    flex: 1;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+/* 6. Controles */
+
+.controles{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 1rem;
+    padding: 1.5rem;
+    background-color: var(--color-superficie);
+    border-radius: var(--radio);
+    box-shadow: var(--sombra);
+}
+
+.campo{
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+
+}   
+
+.campo label{
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+
+/* 7. Formulario y botón */
+select,
+.boton{
+    font: inherit;
+    padding: 0.6rem 1rem;
+    border-radius: 8px;
+    min-height: 44px;
+}
+
+select{
+    border: 1px solid var(--color-borde);
+    background-color: var(--color-superficie);
+    color: var(--color-texto);
+    cursor: pointer;
+}
+
+
+.boton{
+    border: none;
+    background-color: var(--color-primario);
+    color:#ffffff;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.2s, transform 0.1s;
+}
+.boton:hover{
+    background-color: var(--color-primario-hover);
+}
+
+.boton:active{
+    transform:scale(0.97);
+}
+
+/* 8. Foco visible */
+:focus-visible{
+    outline: 3px solid var(--color-foco);
+    outline-offset: 3px;
+}
+
+/* 9. Paleta */
+.paleta{
+    list-style: none;
+    display: grid;
+    grid-template-columns:repeat(auto-fill, minmax(150px, 1fr));
+    gap: 1rem;
+}
+
+.color{
+    background-color: var(--color-superficie);
+    border-radius: var(--radio);
+    box-shadow: var(--sombra);
+    overflow: hidden;
+}
+
+.color__muestra{
+    height: 120px;
+}
+
+.color__codigo {
+    display: block;
+    padding: 0.75rem;
+    font-family: ui-monospace, Consola, monospace;
+    font-size: 0.85rem;
+    text-align: center;
+}
+
+/* 10. Utilidades */
+.visualmente-oculto{
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}
+
+/* 11. Toast (microfeedback) */
+.toast{
+    position: fixed;
+    bottom: 1.5rem;
+    left: 50%;
+    transform: translateX(-50%) translateY(150%);
+    background-color: var(--color-texto);
+    color: #ffffff;
+    padding: 0.75rem 1.25rem;
+    border-radius: 8px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s, transform 0.3s;
+}
+
+.toast--visible{
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
+
+/* 12. Footer */
+.footer{
+    text-align: center;
+    padding: 1.5rem 1rem;
+    color: var(--color-texto-suave);
+    font-size: 0.9rem;
+}
+
+/* 13. Responsive */
+@media (max-width: 600px) {
+    .controles {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .header h1{
+        font-size: 1.6rem;
+    }
+}
+/* 14. Accesibilidad: menos movimiento */
+@media(prefers-reduced-motion: reduce) {
+    *{
+        transition: none !important;
+    }
+}
+
+
+
