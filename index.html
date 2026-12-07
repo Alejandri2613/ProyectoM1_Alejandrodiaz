@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Generador de paletas de colores en HSL y RGBA."
+    <title>Generador de Paletas de Colores</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <header>
+        <h1>Generador de Paletas de colores</h1>
+        <p>Creá combinaciones de colores fácilmente con un solo click</p>
+    </header>
+
+    <main class="main">
+        <section class="controles" aria-label="Opciones de la paleta">
+
+        <div class="campo">
+            <label for="tamano">Cantidad de colores</label>
+            <select id="tamano" name="tamano">
+                <option value="6">6</option>
+                <option value="8">8</option>
+                <option value="9">9</option>
+            </select>
+        </div>
+
+        <div class="campo">
+            <label for="formato">Formato del código</label>
+            <select id="formato" name="formato">
+                <option value="hsl">HSL</option>
+                <option value="rgba">RGBA</option>
+            </select>
+        </div>
+
+        <button type="button" id="btn-generar" class="boton">Generar paleta</button>
+      </section>
+
+      <section aria-labelledby="titulo-paleta">
+        <h2 id="titulo-paleta" class="visualmente-oculto">Paleta generada</h2>
+        <ul id="paleta" class="paleta"></ul>
+
+      </section>
+    </main>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <footer class="footer">
+        <p>Proyecto Integrador Módulo 1 . Alejandro Diaz</p>
+    </footer>
+    <script src="js/app.js"></script>
+    
+</body>
+</html>
