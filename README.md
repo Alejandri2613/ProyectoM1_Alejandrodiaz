@@ -2,30 +2,30 @@
 
 Aplicación web estática e interactiva que genera paleta de colores aleatorias con un solo clic. Permite elegir la cantidad de colores (6, 8 o 9) y ver el código en formato **HSL** o **RGBA**.
 
-Proyecto Integrador del **Módulo 1** . [Henry Academia]
+Proyecto Integrador del **Módulo 1** . Henry.
 
 ## Demo
 
 [Ver la aplicación online](https://alejandri2613.github.io/ProyectoM1_Alejandrodiaz/)
 
-![Vista principal de la aplicación](docs/capturas/01-paleta.hsl.png.png)
+![Vista principal de la aplicación](docs/capturas/01-paleta-hsl.png)
 
 ## Funcionalidades
 
--Botón **"Generar Paleta"** que crea colores aleatorios.
--Selector de tamaño: **6, 8 o 9 colores**.
--Selector de formato: **HSL o RGBA**. Al cambiarlo, los mismo colores se muestran en el nuevo formato sin generar otros.
--**Microfreedback** con un toast que confirma cada acción.
--Diseño **responsive**: se adapta a celular, tablet y escritorio.
--**Accesible**: navagable con teclado, foco visible, labels asociados y buen contraste.
+- Botón **"Generar Paleta"** que crea colores aleatorios.
+- Selector de tamaño: **6, 8 o 9 colores**.
+- Selector de formato: **HSL o RGBA**. Al cambiarlo, los mismo colores se muestran en el nuevo formato sin generar otros.
+- **Microfreedback** con un toast que confirma cada acción.
+- Diseño **responsive**: se adapta a celular, tablet y escritorio.
+- **Accesible**: navagable con teclado, foco visible, labels asociados y buen contraste.
 
 ## tecnologías
 
--HTML5 semántico
--CSS3 (Flexbox, Grid y variables CSS)
--JavaScript (DOM y eventos)
--Git y Github
--GitHub pages
+- HTML5 semántico
+- CSS3 (Flexbox, Grid y variables CSS)
+- JavaScript (DOM y eventos)
+- Git y Github
+- GitHub pages
 
 ## Cómo usarla
 
@@ -34,7 +34,7 @@ Proyecto Integrador del **Módulo 1** . [Henry Academia]
 3. Tocá **"Generar paleta"**.
 4. Si cambiás el formato, los códigos se actualizan al instante.
 
-## ## 💻 Cómo ejecutarla en tu computadora
+## 💻 Cómo ejecutarla en tu computadora
 
 1. Cloná el repositorio:
 
@@ -196,9 +196,9 @@ ProyectoM1_Alejandrodiaz/
 
 ## Posibles mejoras
 
--Copiar el código de un color al hacer clic.
--Bloquear colores para conservarlos al generar una paleta nueva.
--Guardar paletas favoritas en `localStorage`.
+- Copiar el código de un color al hacer clic.
+- Bloquear colores para conservarlos al generar una paleta nueva.
+- Guardar paletas favoritas en `localStorage`.
 
 ## Autor
 
