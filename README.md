@@ -105,7 +105,7 @@ Proyecto Integrador del **Módulo 1** . [Henry Academia]
     └── uso-ia.md
   ```
 
-##Capturas
+## Capturas
  
   | HSL | RGBA |
 |---|---|
